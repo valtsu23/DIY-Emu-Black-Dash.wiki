@@ -45,11 +45,13 @@ If there line starts with # then the line is disabled, if there is no hashtag, t
 2. dtoverlay=mcp2515-can1,oscillator=16000000,interrupt=25
 3. dtoverlay=pwm
 4. dtoverlay=goodix
+
 **Describtions for above**
 1. Power relay
 2. Can Bus chip
 3. Hardware pwm for screen backlight control
 4. Display touchscreen support
+
 **If you want you can speed up the boot by adding or modifying these lines**
 * initial_turbo=20
 * disable_splash=1
