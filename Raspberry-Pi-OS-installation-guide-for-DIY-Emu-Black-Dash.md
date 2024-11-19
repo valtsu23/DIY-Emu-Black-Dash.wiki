@@ -64,7 +64,7 @@ If there line starts with # then the line is disabled, if there is no hashtag, t
 ## Edit dash.py file
 `nano Dash/dash.py`
 
-Modify line 21 and add your user name
+**Modify line 21 and add your user name**
 ## Enabling auto start of the dash.py program
 `nano .bashrc`
 
