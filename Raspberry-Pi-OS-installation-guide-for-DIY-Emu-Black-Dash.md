@@ -2,7 +2,7 @@
 ## Hardware:
 * Raspberry Pi 4 4Gb
 * SanDisk Extreme Pro UHS-I U3 64GB microSD card OS install
-* Download and install Raspberry Pi Imager
+## Download and install Raspberry Pi Imager
 * Install Raspberry Pi OS Lite (64-bit). Bookworm version is installed in my case 
 ## After initial setup of the OS use command: `sudo raspi-config`
 * From System Options enable autologin to console and Wlan, if Ethernet isn’t used
