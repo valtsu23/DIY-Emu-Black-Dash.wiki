@@ -104,10 +104,12 @@ Modify line 21 and add your user name
 
 **Disable line**
 * arm_boost=1
+
 **Add these lines**
 * arm_freq=2100
 * gpu_freq=750
 * over_voltage=6
+
 **Boot time to functional dash without overclocking was 20s. With overclocking 18s.**
 ## References
 * https://learn.adafruit.com/python-virtual-environment-usage-on-raspberry-pi/overview
