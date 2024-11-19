@@ -3,7 +3,8 @@
 * Raspberry Pi 4 4Gb
 * SanDisk Extreme Pro UHS-I U3 64GB microSD card OS install
 * Download and install Raspberry Pi Imager
-* Install Raspberry Pi OS Lite (64-bit). Bookworm version is installed in my case After initial setup of the OS use command: sudo raspi-config
+* Install Raspberry Pi OS Lite (64-bit). Bookworm version is installed in my case 
+## After initial setup of the OS use command: `sudo raspi-config`
 * From System Options enable autologin to console and Wlan, if Ethernet isn’t used
 * From Interface Options enable SPI and i2c
 * You can also enable SSH-connection, so you can copy paste to command line. [Here is a guide for SSH-connection](https://www.onlogic.com/eu/blog/how-to-ssh-into-raspberry-pi/) (mouse right click to paste to command line in Putty)
